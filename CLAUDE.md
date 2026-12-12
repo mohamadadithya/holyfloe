@@ -167,20 +167,20 @@ react, react-dom                   18.3.1 / 19.3.1   MIT   # e2e/react18, e2e/re
 vite                               8.3.4     MIT            # e2e
 @vitejs/plugin-react               6.1.2     MIT            # e2e
 @playwright/test                   1.64.1    Apache-2.0     # e2e, chromium only
-next                               16.4.2    MIT            # e2e/next-app
+next                               16.4.5    MIT            # e2e/next-app
 @types/node                        26.6.5    MIT            # e2e/next-app
 # docs site, resolved 2026-10-19 from npm (D-099)
-astro                              7.4.0     MIT   node >=22.22   # site/
+astro                              7.4.7     MIT   node >=22.22   # site/
 @astrojs/starlight                 0.42.6    MIT            # site/
 # M2, resolved 2026-10-18 from npm
 vue                                3.5.44    MIT            # fixtures/typecheck/vue, e2e/vue3
 vue-tsc                            3.3.13    MIT            # fixtures/typecheck/vue
 @vitejs/plugin-vue                 6.0.10    MIT            # e2e/vue3
-nuxt                               4.6.2     MIT   node ^22.22.3 || ^24.15   # e2e/nuxt
+nuxt                               4.6.4     MIT   node ^22.22.3 || ^24.15   # e2e/nuxt
 svelte                             5.57.2    MIT            # fixtures/typecheck/svelte, e2e/svelte5, e2e/sveltekit
 svelte-check                       4.7.7     MIT            # fixtures/typecheck/svelte
 @sveltejs/vite-plugin-svelte       7.3.1     MIT            # e2e/svelte5, e2e/sveltekit
-@sveltejs/kit                      3.1.0     MIT   node >=22.17   # e2e/sveltekit
+@sveltejs/kit                      3.1.1     MIT   node >=22.17   # e2e/sveltekit
 @sveltejs/adapter-node             6.0.0     MIT            # e2e/sveltekit
 typescript (Vue/Svelte tooling)    6.0.3     Apache-2.0     # vue-tsc, svelte-check, SvelteKit: TS 7 has no classic JS API (D-071)
 # reference only (D-003/D-004, do not depend on):
